@@ -1,0 +1,16 @@
+name = "verified_agnosticfl"
+version = "0.1.0"
+license = "MIT"
+defaultTargets = ["VerifiedAgnosticFL"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "VerifiedAgnosticFL"
